@@ -1,0 +1,17 @@
+{
+  "name": "tictactoe-multiplayer",
+  "version": "1.0.0",
+  "description": "Multiplayer Tic-Tac-Toe game built by Ralph",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
